@@ -1,4 +1,4 @@
-# Project Title: [Your Project Title]
+# Project Title: Meditrakk
 
 **A [brief, one-sentence description of the project's purpose].**
 
@@ -15,12 +15,13 @@
     *   **Backend (if applicable):** If you're using a backend (e.g., a database, API), describe its architecture and technologies used (e.g., Node.js with Express, serverless functions, database type). If you're using a headless CMS or other external service, explain how it integrates.
     *   **Data Flow:** Briefly explain how data flows through the application. Diagrams can be very helpful here (embed images directly in the wiki or link to them).
 *   **2.2. Technology Stack:** List all technologies used, including versions:
-    *   Next.js (version)
-    *   React (version)
-    *   Node.js (version)
-    *   [Other libraries/frameworks, e.g., Tailwind CSS, Material UI, Axios]
-    *   Database (if applicable, e.g., PostgreSQL, MongoDB)
-    *   Deployment platform (e.g., Vercel, Netlify)
+    *   Next.js 15.1.6
+    *   React ^19.0.0
+    *   Node.js 22.11.0
+    *   Tailwind CSS 3.4.1
+    *   ShadCN
+    *   Database: Supabase
+    *   Deployment platform: Vercel
 *   **2.3. Key Components and Features:** Describe the most important components and features of your application. Explain their purpose and how they work. This could include:
     *   Authentication/Authorization (if implemented)
     *   Data fetching strategies
@@ -41,7 +42,7 @@
 
 ## 4. Deployment
 
-*   Explain how the application is deployed (e.g., Vercel, Netlify, AWS).
+*   The application is deployed via Vercel.
 *   Provide a link to the live deployed application (if applicable).
 
 ## 5. Future Work
