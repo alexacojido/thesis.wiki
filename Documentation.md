@@ -1,4 +1,4 @@
-# Project Title: Meditrakk
+# Meditrakk
 
 **A [brief, one-sentence description of the project's purpose].**
 
