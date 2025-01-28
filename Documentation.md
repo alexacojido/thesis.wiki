@@ -1,12 +1,12 @@
-# Meditrakk
+# MediTrakk
 
 **A [brief, one-sentence description of the project's purpose].**
 
 ## 1. Introduction
 
-*   **1.1. Overview:** Briefly explain the project's goals and what problem it solves. This should be concise and accessible to a non-technical audience.
-*   **1.2. Background/Motivation:** Briefly discuss the context of the project. Why did you choose this topic? What existing solutions are there, and what are their limitations?
-*   **1.3. Scope:** Clearly define what the project includes and, importantly, what it *doesn't* include. This helps set expectations.
+*   **1.1. Overview:** MediaTrakk aims to solve waiting in queue for one location and allows for easier access for the patient to view their records, and admin to manage patients.
+*   **1.2. Background/Motivation:** We chose this topic as we've experienced first hand how hard it is to wait in line. There are other solutions out there but their limitation is that they cost a lot.
+*   **1.3. Scope:** This project includes Clearly define what the project includes and, importantly, what it *doesn't* include. This helps set expectations.
 
 ## 2. Technical Design
 
@@ -32,18 +32,17 @@
 ## 3. Implementation Details
 
 *   **3.1. Project Setup:** Provide instructions on how to set up the project locally. This should include:
-    *   Prerequisites (e.g., Node.js, npm/yarn)
-    *   Steps to clone the repository
-    *   Steps to install dependencies
-    *   Steps to run the development server
+    *   Prerequisites: node
+    *   clone the repository: use github desktop
+    *   install dependencies: `npm install`
+    *   run the development server: `npm run dev`
 *   **3.2. Code Structure:** Briefly explain the project's directory structure. This helps others navigate the codebase.
 *   **3.3. Key Code Examples:** Include snippets of important code to illustrate key concepts or functionalities. Explain what the code does. Keep these concise and focused.
 *   **3.4. Testing (if applicable):** Describe any testing you performed (e.g., unit tests, integration tests, end-to-end tests).
 
 ## 4. Deployment
 
-*   The application is deployed via Vercel.
-*   Provide a link to the live deployed application (if applicable).
+*   The application is deployed via Vercel. https://thesis-one-pi.vercel.app
 
 ## 5. Future Work
 
