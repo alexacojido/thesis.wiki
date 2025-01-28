@@ -15,7 +15,7 @@ Welcome to the documentation for MediTrakk, a Web Application designed to improv
 
 Ready to explore [MediTrakk]? Here's how to get started:
 
-*   **For Users:** If you're looking to use the application, visit the live deployment: [MediTrakk](thesis-one-pi.vercel.app)
+*   **For Users:** If you're looking to use the application, visit the live deployment: thesis-one-pi.vercel.app
 *   **For Developers:** If you're interested in contributing to the project or running it locally, follow the setup instructions in the [Implementation Details](Implementation-Details) section of this documentation.
 
 ## Documentation Sections
