@@ -1,13 +1,13 @@
 # MediTrakk
 
-**A [brief, compelling one-sentence description of the project's core value proposition].**
+MediTrakk aims to streamline patient and doctor interaction reducing queue time and improving communication.
 
-Welcome to the documentation for [MediTrakk], a [briefly describe the type of application, e.g., web application, platform, tool] designed to [explain the main purpose or benefit]. This documentation provides a comprehensive overview of the project, including its technical design, implementation details, and usage instructions.
+Welcome to the documentation for MediTrakk, a Web Application designed to improve patient care. This documentation provides a comprehensive overview of the project, including its technical design, implementation details, and usage instructions.
 
 ## Key Features
 
-*   **[Admin Dashboard]:** [Brief description of the feature and its benefits. Use strong action verbs.] (e.g., *Real-time collaboration: Enables multiple users to work on documents simultaneously, improving team productivity.*)
-*   **[Patient Dashboard]:** [Brief description of the feature and its benefits.] (e.g., *Intuitive user interface: Provides a clean and easy-to-navigate interface, ensuring a smooth user experience.*)
+*   **Admin Dashboard:** [Brief description of the feature and its benefits. Use strong action verbs.] (e.g., *Real-time collaboration: Enables multiple users to work on documents simultaneously, improving team productivity.*)
+*   **Patient Dashboard:** [Brief description of the feature and its benefits.] (e.g., *Intuitive user interface: Provides a clean and easy-to-navigate interface, ensuring a smooth user experience.*)
 *   **[Feature 3]:** [Brief description of the feature and its benefits.] (e.g., *Secure data storage: Protects user data with robust encryption and security measures, ensuring data privacy.*)
 *   **(Optional) [Feature 4], [Feature 5], etc.:** Add more key features as needed.
 
@@ -15,7 +15,7 @@ Welcome to the documentation for [MediTrakk], a [briefly describe the type of ap
 
 Ready to explore [MediTrakk]? Here's how to get started:
 
-*   **For Users:** If you're looking to use the application, visit the live deployment: [Link to Live Deployment (if applicable)]
+*   **For Users:** If you're looking to use the application, visit the live deployment: [thesis-one-pi.vercel.app (MediTrakk)]
 *   **For Developers:** If you're interested in contributing to the project or running it locally, follow the setup instructions in the [Implementation Details](Implementation-Details) section of this documentation.
 
 ## Documentation Sections
@@ -43,17 +43,3 @@ For any questions or feedback, please feel free to [provide contact information,
 ## License
 
 [Specify the project's license (e.g., MIT License, GPL). This is crucial for open-source projects. Include a link to the full license text if possible.]
-
----
-
-This homepage provides a high-level overview of your project and guides users and developers to the relevant sections of the documentation. Remember to replace the bracketed placeholders with your project's specific information.
-
-**Key improvements in this version:**
-
-*   **Compelling opening:** Starts with a strong headline and a concise description of the project's value.
-*   **Key Features section:** Highlights the most important features and their benefits.
-*   **Clear call to action:** Provides clear instructions for both users and developers.
-*   **Structured navigation:** Clearly outlines the different sections of the documentation.
-*   **"About the Project" section:** Provides more context and background information.
-*   **Contact information:** Facilitates communication and feedback.
-*   **License information:** Essential for open-source projects.
