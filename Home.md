@@ -2,18 +2,18 @@
 
 **A [brief, compelling one-sentence description of the project's core value proposition].**
 
-Welcome to the documentation for [Your Project Title], a [briefly describe the type of application, e.g., web application, platform, tool] designed to [explain the main purpose or benefit]. This documentation provides a comprehensive overview of the project, including its technical design, implementation details, and usage instructions.
+Welcome to the documentation for [MediTrakk], a [briefly describe the type of application, e.g., web application, platform, tool] designed to [explain the main purpose or benefit]. This documentation provides a comprehensive overview of the project, including its technical design, implementation details, and usage instructions.
 
 ## Key Features
 
-*   **[Feature 1]:** [Brief description of the feature and its benefits. Use strong action verbs.] (e.g., *Real-time collaboration: Enables multiple users to work on documents simultaneously, improving team productivity.*)
-*   **[Feature 2]:** [Brief description of the feature and its benefits.] (e.g., *Intuitive user interface: Provides a clean and easy-to-navigate interface, ensuring a smooth user experience.*)
+*   **[Admin Dashboard]:** [Brief description of the feature and its benefits. Use strong action verbs.] (e.g., *Real-time collaboration: Enables multiple users to work on documents simultaneously, improving team productivity.*)
+*   **[Patient Dashboard]:** [Brief description of the feature and its benefits.] (e.g., *Intuitive user interface: Provides a clean and easy-to-navigate interface, ensuring a smooth user experience.*)
 *   **[Feature 3]:** [Brief description of the feature and its benefits.] (e.g., *Secure data storage: Protects user data with robust encryption and security measures, ensuring data privacy.*)
 *   **(Optional) [Feature 4], [Feature 5], etc.:** Add more key features as needed.
 
 ## Getting Started
 
-Ready to explore [Your Project Title]? Here's how to get started:
+Ready to explore [MediTrakk]? Here's how to get started:
 
 *   **For Users:** If you're looking to use the application, visit the live deployment: [Link to Live Deployment (if applicable)]
 *   **For Developers:** If you're interested in contributing to the project or running it locally, follow the setup instructions in the [Implementation Details](Implementation-Details) section of this documentation.
@@ -33,7 +33,7 @@ This documentation is organized into the following sections:
 [Expand on the project's background and purpose. You could include:]
 
 *   **Problem Statement:** Briefly describe the problem that this project aims to solve.
-*   **Target Audience:** Who is this project intended for?
+*   **Target Audience:** This project is intended for the patients and doctors of malibiran medical clinic Who is this project intended for?
 *   **Project Goals:** What are the main objectives of the project?
 
 ## Contact
