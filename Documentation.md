@@ -16,7 +16,7 @@
     *   **Data Flow:** Briefly explain how data flows through the application. Diagrams can be very helpful here (embed images directly in the wiki or link to them).
 *   **2.2. Technology Stack:** List all technologies used, including versions:
     *   Next.js 15.1.6
-    *   React ^19.0.0
+    *   React ^18.0.0
     *   Node.js 22.11.0
     *   Tailwind CSS 3.4.1
     *   ShadCN
